@@ -14,12 +14,12 @@ Mobile Software Engineer with 4+ years shipping Flutter in production — health
 
 ## About
 
-At **Tuba**, I build healthcare and insurance apps for Saudi Arabia — **My Tuba**, **Tuba Business**, and **TubaPay** (SMS payment links). At **Kitch**, I work on a recipe and meal-planning app with **25,000+ active users**, where I led the migration to Clean Architecture and work on deep linking and app flavors.
+At **Tuba**, I build healthcare and insurance apps for Saudi Arabia — **My Tuba**, **Tuba Business**, and **TubaPay** (SMS payment links). At **Kitch**, I work on a recipe and meal-planning app with 55,000+ downloads across iOS and Android, where I led the migration to Clean Architecture and work on deep linking and app flavors.
 
 ## Featured work
 
 - **My Tuba / Tuba Business / TubaPay** — production healthcare & insurance apps for Saudi Arabia, including the payments flow _(private / employer code)_
-- **Kitch** — recipe and meal-planning app, 25,000+ active users; led the Clean Architecture migration _(private / employer code)_
+- **Kitch** — recipe and meal-planning app, 55,000+ downloads across iOS and Android; led the Clean Architecture migration _(private / employer code)_
 - **[aster](https://github.com/ahmedabdelfattah7/aster)** — native macOS menu-bar pet that reacts to your Claude Code sessions. Swift, MIT.
 - **[2as-w-laz2](https://github.com/ahmedabdelfattah7/2as-w-laz2)** — macOS clipboard history utility built with Flutter and Swift — menu-bar app with ⌘⇧V shortcut.
 - **[my_profile](https://github.com/ahmedabdelfattah7/my_profile)** — my portfolio website, built with Flutter Web.
